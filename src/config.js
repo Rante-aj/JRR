@@ -9,7 +9,7 @@ module.exports = {
   discord: {
     clientId: '1561120591308918874',
     guildId: '1553869410459062354',
-    requiredRoleId: null,
+    requiredRoleId: '1561178418882674708',
     invite: 'https://discord.gg/cPEkEnBNVX'
   },
 
