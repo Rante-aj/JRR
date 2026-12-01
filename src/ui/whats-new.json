@@ -1,4 +1,14 @@
 {
+  "0.1.2": {
+    "fork": true,
+    "date": "2026-11",
+    "items": [
+      {
+        "title": "Member role now required",
+        "text": "JRR now only unlocks for members who have the ╭︲Member・ ╯ role in the JRR Discord. Being in the server is no longer enough. This is re-checked every few minutes, so losing the role locks JRR."
+      }
+    ]
+  },
   "0.1.1": {
     "fork": true,
     "date": "2026-11",
