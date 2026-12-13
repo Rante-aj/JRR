@@ -1,0 +1,64 @@
+{
+  "name": "jrr",
+  "productName": "JRR",
+  "version": "0.1.3",
+  "description": "JRR: a fork of JR (by BradysLabs) for Animal Jam Classic.",
+  "author": "BradysLabs",
+  "license": "MIT",
+  "private": true,
+  "main": "src/main/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "electron .",
+    "build": "electron-builder build --win --publish never",
+    "release": "electron-builder build --win --publish always"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rante-aj/JRR.git"
+  },
+  "build": {
+    "appId": "com.ranteaj.jrr",
+    "productName": "JRR",
+    "copyright": "Copyright (c) 2026 BradysLabs",
+    "artifactName": "jrr-setup-${version}.${ext}",
+    "files": [
+      "src/**/*",
+      "plugins/**/*",
+      "data/worth/values.json",
+      "data/worth/image-colors.json",
+      "assets/**/*",
+      "package.json",
+      "LICENSE"
+    ],
+    "asarUnpack": [
+      "plugins/**/*",
+      "assets/**/*",
+      "data/worth/values.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "shortcutName": "JRR"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "Rante-aj",
+      "repo": "JRR"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  }
+}

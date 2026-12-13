@@ -1,0 +1,102 @@
+{
+  "0.1.3": {
+    "fork": true,
+    "date": "2026-12",
+    "items": [
+      {
+        "title": "JRR QOL",
+        "text": "This public JRR is now the quality-of-life version. Adventure automations (the adventure gear, Auto Run, Auto Adventures on the World Map and Gem Farm), Masterpiece Studio, Masterpiece User Transfer, the Art Studio Picture button, Achievements and the Membership toggle (member features on your own game) have been removed."
+      },
+      {
+        "title": "Item worth",
+        "text": "Worth values now come only from the copy that ships with JRR and no longer update online."
+      }
+    ]
+  },
+  "0.1.2": {
+    "fork": true,
+    "date": "2026-11",
+    "items": [
+      {
+        "title": "Member role now required",
+        "text": "JRR now only unlocks for members who have the ╭︲Member・ ╯ role in the JRR Discord. Being in the server is no longer enough. This is re-checked every few minutes, so losing the role locks JRR."
+      }
+    ]
+  },
+  "0.1.1": {
+    "fork": true,
+    "date": "2026-11",
+    "items": [
+      {
+        "title": "Jammer Wall",
+        "text": "Jammer Wall popups no longer appear."
+      },
+      {
+        "title": "Shop Explorer",
+        "text": "Shops in every den you visit (never your own) are read on their own, even with Shop Explorer closed. Open a shop from the list in one click."
+      },
+      {
+        "title": "Favorite items",
+        "text": "Point at any item and click its star. The ★ tab next to Clothes and Trade shows your favorites (any color, or exact color only), and a popup tells you when a shop you’re in has one."
+      },
+      {
+        "title": "Favorites in trade lists",
+        "text": "A green square marks your favorites in other players’ trade lists. The trade button under the Jam-A-Gram button lists the favorites in this room’s trade lists; click one to open that player’s trade list. Turn on Check trades automatically in the ★ tab’s Settings."
+      },
+      {
+        "title": "Buy More",
+        "text": "Type how many to buy (up to 999), and bought copies no longer get stuck as worn."
+      },
+      {
+        "title": "Edit Animal",
+        "text": "Save Outfit and Try On sit next to Glow, so they no longer cover the search bar."
+      }
+    ]
+  },
+  "0.1.0": {
+    "fork": true,
+    "date": "2026-11",
+    "items": [
+      {
+        "title": "JRR",
+        "text": "Made by Rante, based on JR by BradysLabs, with the extra features below. It installs next to JR and keeps its own settings."
+      },
+      {
+        "title": "Recycle screen",
+        "text": "Search, more ways to sort, Shift-click to pick a range, and the Presets button in the title bar."
+      },
+      {
+        "title": "My Shop",
+        "text": "Pick several items and price them one after another, price-match buttons, gem prices rounded with a confirm."
+      },
+      {
+        "title": "Starred players",
+        "text": "Star players on their card, add notes, see them in a Starred tab of your buddy list and with a star on their name tag."
+      },
+      {
+        "title": "JR Buttons setting",
+        "text": "One switch in Settings hides every JR button in the game."
+      },
+      {
+        "title": "Special-animal pattern colors",
+        "text": "Color each part of a special animal’s pattern, plus a basic / all colors button next to Glow."
+      },
+      {
+        "title": "Special animals in the Animal Buyer",
+        "text": "Buy special animals with their diamond item; ones you owned before cost gems."
+      },
+      {
+        "title": "Clothing tab",
+        "text": "A tab on the player card showing what their animal is wearing."
+      },
+      {
+        "title": "Packet Spammer",
+        "text": "Import / export, drag or ^ v to reorder, and edit any line in place."
+      },
+      {
+        "title": "Jam-A-Gram favourites",
+        "text": "Star a background and an icon; new Jam-A-Grams start on them."
+      }
+    ]
+  }
+}
